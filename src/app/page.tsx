@@ -26,19 +26,23 @@ export default function Home() {
       </div>
 
       <TerminalBox title="ABOUT">
-        <p className="text-amber">
-          Started young, fell in love with tech, never looked back. 12+ years
-          later I am still chasing the same thing: using technology to optimize
-          real-life flows &mdash; internal platforms, automation,
-          business-critical tools.
-        </p>
-        <br />
-        <p className="text-amber-dim">
-          Currently building on Embraer&apos;s enterprise e-commerce platform at
-          GSW Software. Stack lives mostly around React, Node, Next.js,
-          PostgreSQL, and MongoDB. Lately falling in love with AI all over again
-          &mdash; without ever letting go of the code foundations.
-        </p>
+        <div className="space-y-4 text-amber-dim">
+          <p className="text-amber">
+            I’m a Senior Full-Stack Engineer with 10+ years of experience
+            building, improving, and scaling software.
+          </p>
+          <p>
+            I help businesses turn ideas into production-ready applications, fix
+            AI-generated codebases, integrate complex systems, and automate
+            repetitive processes.
+          </p>
+          <p>
+            I combine experienced software engineering with AI-powered
+            development workflows to deliver reliable solutions with shorter
+            development cycles.
+          </p>
+          <p>Available for freelance projects worldwide.</p>
+        </div>
       </TerminalBox>
 
       <TerminalBox title="LINKS">
