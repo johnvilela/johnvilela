@@ -1,5 +1,26 @@
 [
   {
+    "name": "Finux",
+    "startDate": "2026-11",
+    "endDate": "present",
+    "description": "A terminal-based personal finance manager that tracks accounts, credit card bills, budgets, and savings goals, with local storage and AI assistant integration.",
+    "techStack": ["Go", "SQLite", "Bubble Tea", "MCP"]
+  },
+  {
+    "name": "Elemental",
+    "startDate": "2026-10",
+    "endDate": "present",
+    "description": "A 2D platformer with fire, wind, and stone powers, built with a custom game engine and a level editor that reloads maps during play.",
+    "techStack": ["C++20", "SDL3", "CMake"]
+  },
+  {
+    "name": "Memoria",
+    "startDate": "2026-07",
+    "endDate": "present",
+    "description": "A long-term memory tool that turns Claude Code and Codex sessions into a searchable, version-controlled Markdown wiki of project decisions and debugging notes.",
+    "techStack": ["Go", "Markdown", "MCP"]
+  },
+  {
     "name": "Motolink",
     "startDate": "2025-12",
     "endDate": "present",
