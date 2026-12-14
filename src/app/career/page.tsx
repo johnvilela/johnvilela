@@ -1,21 +1,22 @@
-import type { Metadata } from "next";
 import { TerminalBox } from "@/components/terminal-box";
 import careerData from "@/data/career.json";
+import { pageMetadata } from "@/seo";
 import type { CareerEntry } from "@/types";
 
-export const metadata: Metadata = {
-  title: "Career",
-};
+export const metadata = pageMetadata("/career");
 
 export default function CareerPage() {
   const entries = careerData as CareerEntry[];
 
   return (
     <div className="flex flex-col gap-6">
-      <div className="text-glow">
-        <span className="text-amber-dim">C:\CAREER&gt;</span>{" "}
-        <span className="text-amber-bright">dir /timeline</span>
-      </div>
+      <h1 className="text-glow">
+        <span className="sr-only">John Vilela’s engineering career</span>
+        <span aria-hidden="true" data-nosnippet>
+          <span className="text-amber-dim">C:\CAREER&gt;</span>{" "}
+          <span className="text-amber-bright">dir /timeline</span>
+        </span>
+      </h1>
 
       <p className="text-amber-dim text-sm">
         Displaying {entries.length} entries...

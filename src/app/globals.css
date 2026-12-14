@@ -89,7 +89,6 @@ body::after {
 
 a {
   color: var(--color-amber-bright);
-  text-decoration: none;
 }
 
 a:hover {

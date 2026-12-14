@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { VT323 } from "next/font/google";
 import { TerminalWindow } from "@/components/terminal-window";
+import { siteUrl } from "@/seo";
 import "./globals.css";
 
 const vt323 = VT323({
@@ -10,11 +11,8 @@ const vt323 = VT323({
 });
 
 export const metadata: Metadata = {
-  title: {
-    default: "John Vilela",
-    template: "%s | John Vilela",
-  },
-  description: "John Vilela - Software engineer",
+  metadataBase: new URL(siteUrl),
+  robots: { "max-image-preview": "large" },
 };
 
 export default function RootLayout({

@@ -1,10 +1,8 @@
-import type { Metadata } from "next";
 import projectsData from "@/data/projects.json";
+import { pageMetadata } from "@/seo";
 import type { ProjectEntry } from "@/types";
 
-export const metadata: Metadata = {
-  title: "Projects",
-};
+export const metadata = pageMetadata("/projects");
 
 export default function ProjectsPage() {
   const projects = (projectsData as ProjectEntry[]).sort((a, b) =>
@@ -15,10 +13,13 @@ export default function ProjectsPage() {
 
   return (
     <div className="flex flex-col gap-4">
-      <div className="text-glow">
-        <span className="text-amber-dim">C:\PROJECTS&gt;</span>{" "}
-        <span className="text-amber-bright">dir /chronological</span>
-      </div>
+      <h1 className="text-glow">
+        <span className="sr-only">Software projects by John Vilela</span>
+        <span aria-hidden="true" data-nosnippet>
+          <span className="text-amber-dim">C:\PROJECTS&gt;</span>{" "}
+          <span className="text-amber-bright">dir /chronological</span>
+        </span>
+      </h1>
 
       <p className="text-amber-dim text-sm">
         Displaying {projects.length} projects...
@@ -38,22 +39,32 @@ export default function ProjectsPage() {
                   <span className="text-amber-bright text-glow-strong text-lg">
                     [{year}]
                   </span>
-                  <span className="text-amber-dim flex-1 overflow-hidden whitespace-nowrap">
+                  <span
+                    data-nosnippet
+                    aria-hidden="true"
+                    className="text-amber-dim flex-1 overflow-hidden whitespace-nowrap"
+                  >
                     &#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;&#9472;
                   </span>
                 </div>
               )}
 
-              <div className="pl-2 sm:pl-4 py-2 border-l border-amber-dim ml-3">
+              <div
+                id={project.name.toLowerCase().replace(/\s+/g, "-")}
+                className="scroll-mt-4 pl-2 sm:pl-4 py-2 border-l border-amber-dim ml-3"
+              >
                 <div className="relative">
-                  <div className="absolute left-[-calc(0.75rem+1px)] sm:left-[-calc(1rem+1px)] top-1 text-amber-dim">
+                  <div
+                    aria-hidden="true"
+                    className="absolute left-[-calc(0.75rem+1px)] sm:left-[-calc(1rem+1px)] top-1 text-amber-dim"
+                  >
                     &#9500;&#9472;
                   </div>
                   <div className="pl-4 sm:pl-6">
                     <div className="flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-1">
-                      <div className="text-amber-bright text-glow">
+                      <h2 className="text-amber-bright text-glow">
                         {project.name}
-                      </div>
+                      </h2>
                       <span className="text-amber-dim text-sm">
                         [{project.startDate} → {project.endDate}]
                       </span>
